@@ -1,0 +1,13 @@
+export const tokens = {
+  colors: {
+    bgPrimary: "var(--ds-color-bg-primary)",
+    textOnPrimary: "var(--ds-color-text-on-primary)",
+  },
+  spacing: {
+    s2: "var(--ds-space-2)",
+    s3: "var(--ds-space-3)",
+  },
+  radius: {
+    md: "var(--ds-radius-md)",
+  },
+} as const;

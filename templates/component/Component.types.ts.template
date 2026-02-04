@@ -1,0 +1,8 @@
+import type { ReactNode, HTMLAttributes } from "react";
+
+export type {{ComponentName}}Variant = "TODO";
+
+export interface {{ComponentName}}Props extends HTMLAttributes<HTMLDivElement> {
+  children?: ReactNode;
+  // TODO: add variant props
+}

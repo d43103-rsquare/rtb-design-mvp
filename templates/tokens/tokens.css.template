@@ -1,0 +1,12 @@
+:root {
+  /* colors */
+  --ds-color-bg-primary: #2563eb;
+  --ds-color-text-on-primary: #ffffff;
+
+  /* spacing */
+  --ds-space-2: 0.5rem;
+  --ds-space-3: 0.75rem;
+
+  /* radius */
+  --ds-radius-md: 0.5rem;
+}

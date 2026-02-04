@@ -1,0 +1,20 @@
+{
+  "componentName": "Button",
+  "stories": [
+    {
+      "name": "Default",
+      "type": "default",
+      "notes": "Primary md"
+    },
+    {
+      "name": "Variants",
+      "type": "grid",
+      "notes": "variant x size"
+    },
+    {
+      "name": "States",
+      "type": "states",
+      "notes": "disabled/loading"
+    }
+  ]
+}

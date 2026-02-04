@@ -1,0 +1,69 @@
+{
+  "componentName": "Button",
+  "description": "Clickable action button based on Figma DS",
+  "variants": {
+    "variant": {
+      "values": [
+        "primary",
+        "secondary",
+        "ghost"
+      ],
+      "default": "primary"
+    },
+    "size": {
+      "values": [
+        "sm",
+        "md",
+        "lg"
+      ],
+      "default": "md"
+    }
+  },
+  "props": {
+    "required": [
+      "children"
+    ],
+    "optional": [
+      "variant",
+      "size",
+      "disabled",
+      "loading",
+      "fullWidth",
+      "leadingIcon",
+      "trailingIcon",
+      "ariaLabel",
+      "className"
+    ]
+  },
+  "slots": {
+    "leadingIcon": "ReactNode",
+    "trailingIcon": "ReactNode"
+  },
+  "layoutRules": [
+    "inline-flex",
+    "align-items:center",
+    "gap: var(--ds-space-2)",
+    "padding uses spacing tokens"
+  ],
+  "constraints": [
+    "iconOnly requires ariaLabel",
+    "loading hides icons or replaces content (TODO if unclear)"
+  ],
+  "tokensUsed": {
+    "colors": [
+      "--ds-color-bg-primary",
+      "--ds-color-text-on-primary"
+    ],
+    "typography": [
+      "--ds-font-button"
+    ],
+    "spacing": [
+      "--ds-space-2",
+      "--ds-space-3"
+    ],
+    "radius": [
+      "--ds-radius-md"
+    ],
+    "shadow": []
+  }
+}

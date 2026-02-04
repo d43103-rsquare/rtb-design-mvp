@@ -1,0 +1,333 @@
+@import "tailwindcss";
+
+/* ===== RTB Modulor Design System Tokens (V 0.5.0) ===== */
+
+@theme {
+  /* ========== BRAND COLORS ========== */
+
+  /* Primary Colors - Modulor Purple (from Figma) */
+  --color-primary-0: #F9F8FF;
+  --color-primary-50: #F9F8FF;
+  --color-primary-100: #F6F4FF;
+  --color-primary-200: #F1EEFF;
+  --color-primary-300: #E8E3FF;
+  --color-primary-400: #D6CEFC;
+  --color-primary-500: #B6A7F6;
+  --color-primary-600: #8870ED;
+  --color-primary-700: #5E44CB;
+  --color-primary-800: #382194;
+  --color-primary-900: #271767;
+
+  /* Secondary Colors - Modulor Blue (from Figma) */
+  --color-secondary-0: #F3F6FF;
+  --color-secondary-50: #F3F6FF;
+  --color-secondary-100: #EBF0FE;
+  --color-secondary-200: #DAE4FF;
+  --color-secondary-300: #CEDBFF;
+  --color-secondary-400: #B0C6FF;
+  --color-secondary-500: #6B8FEF;
+  --color-secondary-600: #3C67D8;
+  --color-secondary-700: #23449A;
+  --color-secondary-800: #182F6B;
+  --color-secondary-900: #10204A;
+
+  /* Tertiary Colors - Modulor Teal (from Figma) */
+  --color-tertiary-0: #F1FFFE;
+  --color-tertiary-50: #F1FFFE;
+  --color-tertiary-100: #E9FCFA;
+  --color-tertiary-200: #D7F7F3;
+  --color-tertiary-300: #BCEEE8;
+  --color-tertiary-400: #8FE4D9;
+  --color-tertiary-500: #31C4B2;
+  --color-tertiary-600: #098D7D;
+  --color-tertiary-700: #06625C;
+  --color-tertiary-800: #044440;
+  --color-tertiary-900: #022F2C;
+
+  /* ========== CHROMATIC COLORS ========== */
+
+  /* Red (from Figma) */
+  --color-red-0: #FFEAEC;
+  --color-red-50: #FFEAEC;
+  --color-red-100: #FFCACE;
+  --color-red-200: #F29492;
+  --color-red-300: #E86A68;
+  --color-red-400: #F14541;
+  --color-red-500: #F43022;
+  --color-red-600: #E62323;
+  --color-red-700: #D4141E;
+  --color-red-800: #C80516;
+  --color-red-900: #B90006;
+
+  /* Yellow (from Figma) */
+  --color-yellow-0: #FFF9E1;
+  --color-yellow-50: #FFF9E1;
+  --color-yellow-100: #FFEEB2;
+  --color-yellow-200: #FFE381;
+  --color-yellow-300: #FFD94B;
+  --color-yellow-400: #FFCE1E;
+  --color-yellow-500: #FFC800;
+  --color-yellow-600: #FFB700;
+  --color-yellow-700: #FFA400;
+  --color-yellow-800: #FF9300;
+  --color-yellow-900: #FF7200;
+
+  /* Green (from Figma) */
+  --color-green-0: #E5F6EC;
+  --color-green-50: #E5F6EC;
+  --color-green-100: #C1E7D1;
+  --color-green-200: #99D8B4;
+  --color-green-300: #6DC996;
+  --color-green-400: #49BE80;
+  --color-green-500: #17B26A;
+  --color-green-600: #0DA35F;
+  --color-green-700: #009153;
+  --color-green-800: #007F47;
+  --color-green-900: #006032;
+
+  /* Blue (from Figma) */
+  --color-blue-0: #E2F3FF;
+  --color-blue-50: #E2F3FF;
+  --color-blue-100: #B9E1FF;
+  --color-blue-200: #86CEFF;
+  --color-blue-300: #41B8FF;
+  --color-blue-400: #00AAFF;
+  --color-blue-500: #0090FF;
+  --color-blue-600: #008AFF;
+  --color-blue-700: #0075FF;
+  --color-blue-800: #0062FF;
+  --color-blue-900: #2638E0;
+
+  /* Gray Scale (from Figma) */
+  --color-gray-0: #FFFFFF;
+  --color-gray-50: #FAFAFA;
+  --color-gray-100: #F5F5F5;
+  --color-gray-200: #EEEFF1;
+  --color-gray-300: #E0E0E0;
+  --color-gray-400: #BDBDBD;
+  --color-gray-500: #9E9E9E;
+  --color-gray-600: #757575;
+  --color-gray-700: #616161;
+  --color-gray-800: #424242;
+  --color-gray-900: #212121;
+
+  /* ========== SEMANTIC COLORS ========== */
+
+  /* Success - uses Green */
+  --color-success: var(--color-green-500);
+  --color-success-light: var(--color-green-100);
+  --color-success-dark: var(--color-green-700);
+
+  /* Error/Destructive - uses Red (Figma: danger = red-600) */
+  --color-error: var(--color-red-600);
+  --color-error-light: var(--color-red-100);
+  --color-error-dark: var(--color-red-800);
+
+  /* Warning - uses Yellow (Figma: warning = yellow-600) */
+  --color-warning: var(--color-yellow-600);
+  --color-warning-light: var(--color-yellow-100);
+  --color-warning-dark: var(--color-yellow-800);
+
+  /* Info - uses Blue */
+  --color-info: var(--color-blue-500);
+  --color-info-light: var(--color-blue-100);
+  --color-info-dark: var(--color-blue-700);
+
+  /* ========== BORDER RADIUS (from Figma Modulor) ========== */
+
+  --radius-none: 0px;
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* ========== SHADOWS / ELEVATION (from Figma Modulor) ========== */
+
+  /* Small - 가볍고 미묘한 깊이감 */
+  --shadow-sm: 0 2px 8px 0 rgba(42, 48, 56, 0.10);
+  /* Medium - 기본적인 컴포넌트 상호작용 시 사용 */
+  --shadow-md: 0 2px 10px 0 rgba(42, 48, 56, 0.20);
+  /* Large - 주요 요소나 떠있는 요소에 사용 */
+  --shadow-lg: 0 8px 25px 0 rgba(42, 48, 56, 0.25);
+  /* X Large - 가장 강한 그림자, 모달 등 최상위 컴포넌트에 사용 */
+  --shadow-xl: 0 8px 32px 0 rgba(42, 48, 56, 0.30);
+
+  /* ========== TYPOGRAPHY ========== */
+
+  /* Font Family */
+  --font-sans: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Font Sizes (from Figma Modulor Type Scale) */
+  --font-size-xs: 12px;
+  --font-size-sm: 14px;
+  --font-size-base: 16px;
+  --font-size-lg: 20px;
+  --font-size-xl: 24px;
+  --font-size-2xl: 28px;
+  --font-size-3xl: 32px;
+  --font-size-4xl: 40px;
+  --font-size-5xl: 50px;
+
+  /* Font Weights */
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* Line Heights (from Figma Modulor Type Scale) */
+  --line-height-tight: 1.25;
+  --line-height-normal: 1.6;
+  --line-height-relaxed: 1.75;
+
+  /* ========== ICON COLORS (Service Icons from Figma) ========== */
+
+  --color-icon-primary: #5534e1;
+  --color-icon-primary-light: #785fe7;
+  --color-icon-secondary: #23d35e;
+  --color-icon-secondary-light: #6de696;
+  --color-icon-white: #ffffff;
+  --color-icon-disabled: #9E9E9E;
+
+  /* ========== SPACING (from Modulor Design System) ========== */
+
+  /* Base spacing unit (4px = 0.25rem) */
+  --spacing-unit: 0.25rem;
+
+  /* Space tokens - Modulor naming convention */
+  --space-0: 0;                                  /* 0px   */
+  --space-050: calc(var(--spacing-unit) * 0.5); /* 2px   */
+  --space-100: calc(var(--spacing-unit) * 1);   /* 4px   */
+  --space-125: calc(var(--spacing-unit) * 1.5); /* 6px   */
+  --space-150: calc(var(--spacing-unit) * 2);   /* 8px   */
+  --space-200: calc(var(--spacing-unit) * 3);   /* 12px  */
+  --space-250: calc(var(--spacing-unit) * 4);   /* 16px  */
+  --space-300: calc(var(--spacing-unit) * 5);   /* 20px  */
+  --space-350: calc(var(--spacing-unit) * 6);   /* 24px  */
+  --space-400: calc(var(--spacing-unit) * 7);   /* 28px  */
+  --space-450: calc(var(--spacing-unit) * 8);   /* 32px  */
+  --space-500: calc(var(--spacing-unit) * 9);   /* 36px  */
+  --space-550: calc(var(--spacing-unit) * 10);  /* 40px  */
+  --space-600: calc(var(--spacing-unit) * 11);  /* 44px  */
+  --space-650: calc(var(--spacing-unit) * 12);  /* 48px  */
+  --space-700: calc(var(--spacing-unit) * 14);  /* 56px  */
+  --space-750: calc(var(--spacing-unit) * 16);  /* 64px  */
+  --space-800: calc(var(--spacing-unit) * 20);  /* 80px  */
+
+  /* Legacy spacing aliases (for backwards compatibility) */
+  --spacing-0: var(--space-0);
+  --spacing-1: var(--space-100);
+  --spacing-2: var(--space-150);
+  --spacing-3: var(--space-200);
+  --spacing-4: var(--space-250);
+  --spacing-5: var(--space-300);
+  --spacing-6: var(--space-350);
+  --spacing-8: var(--space-450);
+  --spacing-10: var(--space-550);
+  --spacing-12: var(--space-650);
+  --spacing-16: var(--space-750);
+  --spacing-20: var(--space-800);
+}
+
+/* ===== CSS Variables for Components (shadcn/ui compatible) ===== */
+
+:root {
+  /* Background & Foreground */
+  --background: var(--color-gray-50);
+  --foreground: var(--color-gray-900);
+
+  /* Primary */
+  --primary: var(--color-primary-500);
+  --primary-foreground: #ffffff;
+  --primary-hover: var(--color-primary-600);
+
+  /* Secondary */
+  --secondary: var(--color-gray-100);
+  --secondary-foreground: var(--color-gray-900);
+  --secondary-hover: var(--color-gray-200);
+
+  /* Muted */
+  --muted: var(--color-gray-100);
+  --muted-foreground: var(--color-gray-500);
+
+  /* Border & Input */
+  --border: var(--color-gray-200);
+  --input: var(--color-gray-200);
+  --ring: var(--color-primary-500);
+
+  /* Destructive */
+  --destructive: var(--color-error);
+  --destructive-foreground: #ffffff;
+
+  /* Success */
+  --success: var(--color-success);
+  --success-foreground: #ffffff;
+
+  /* Warning */
+  --warning: var(--color-warning);
+  --warning-foreground: var(--color-gray-900);
+
+  /* Info */
+  --info: var(--color-info);
+  --info-foreground: #ffffff;
+
+  /* Card */
+  --card: #ffffff;
+  --card-foreground: var(--color-gray-900);
+
+  /* Popover */
+  --popover: #ffffff;
+  --popover-foreground: var(--color-gray-900);
+
+  /* Accent */
+  --accent: var(--color-gray-100);
+  --accent-foreground: var(--color-gray-900);
+
+  /* Radius */
+  --radius: var(--radius-md);
+}
+
+/* Dark Mode */
+.dark {
+  --background: var(--color-gray-900);
+  --foreground: var(--color-gray-50);
+
+  --primary: var(--color-primary-500);
+  --primary-foreground: #ffffff;
+
+  --secondary: var(--color-gray-800);
+  --secondary-foreground: var(--color-gray-50);
+
+  --muted: var(--color-gray-800);
+  --muted-foreground: var(--color-gray-400);
+
+  --border: var(--color-gray-700);
+  --input: var(--color-gray-700);
+
+  --card: var(--color-gray-800);
+  --card-foreground: var(--color-gray-50);
+
+  --popover: var(--color-gray-800);
+  --popover-foreground: var(--color-gray-50);
+
+  --accent: var(--color-gray-800);
+  --accent-foreground: var(--color-gray-50);
+}
+
+/* ===== Base Styles ===== */
+
+* {
+  border-color: var(--border);
+}
+
+body {
+  margin: 0;
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

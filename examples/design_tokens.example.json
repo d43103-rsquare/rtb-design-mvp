@@ -1,0 +1,23 @@
+{
+  "colors": {
+    "--ds-color-bg-primary": "#2563eb",
+    "--ds-color-text-on-primary": "#ffffff",
+    "--ds-color-bg-secondary": "#f3f4f6"
+  },
+  "typography": {
+    "--ds-font-button": {
+      "fontFamily": "Inter",
+      "fontSize": "0.875rem",
+      "fontWeight": 600,
+      "lineHeight": "1.25rem"
+    }
+  },
+  "spacing": {
+    "--ds-space-2": "0.5rem",
+    "--ds-space-3": "0.75rem"
+  },
+  "radius": {
+    "--ds-radius-md": "0.5rem"
+  },
+  "shadow": {}
+}

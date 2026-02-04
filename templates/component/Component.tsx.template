@@ -1,0 +1,18 @@
+import React from "react";
+import { cn } from "../../utils/cn";
+import { {{ComponentName}}Props } from "./{{ComponentName}}.types";
+
+export function {{ComponentName}}(props: {{ComponentName}}Props) {
+  const {
+    className,
+    children,
+    // TODO: destructure variant props
+    ...rest
+  } = props;
+
+  return (
+    <div className={cn("TODO-classes", className)} {...rest}>
+      {children}
+    </div>
+  );
+}
